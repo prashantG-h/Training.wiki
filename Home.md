@@ -7,3 +7,5 @@ https://www.edaplayground.com/x/9YKf -->> AA arys
 https://www.edaplayground.com/x/QPTV --->> Class and its methods
 
 https://www.edaplayground.com/x/sLNj ----->>parameterized class and its types
+
+https://www.edaplayground.com/x/EpkE --overiding the paramemterized classes
