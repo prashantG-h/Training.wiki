@@ -8,4 +8,4 @@ https://www.edaplayground.com/x/QPTV --->> Class and its methods
 
 https://www.edaplayground.com/x/sLNj ----->>parameterized class and its types
 
-https://www.edaplayground.com/x/EpkE --overiding the paramemterized classes
+https://www.edaplayground.com/x/EpkE --overiding the paramemterized classes and bit slicing operator
