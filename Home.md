@@ -16,4 +16,6 @@ https://www.edaplayground.com/x/gppR ---> Assignment Questions
 
 https://www.edaplayground.com/x/ZwiJ ---> 21-07-2026  Worked on the Virtual classes ,stream operators
 
+https://www.edaplayground.com/x/Kymt -->  22-07-2026 Bit stream operators 
+
 https://www.edaplayground.com/x/kBuY ---> 23-07-2026  Worked on th interfaces and its instatiating woith 2 modules
