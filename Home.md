@@ -28,3 +28,5 @@ https://www.edaplayground.com/x/pz2r ---> 27-7-26  Worked on the  import and exp
 https://www.edaplayground.com/x/Zdru  ---> 28-7-26  Access methods defined in module in class and Assignment Question(+ and *)
 
 https://www.edaplayground.com/x/cMz_   ---> 29-7-26  Worked on the import and exports and implemented them
+
+https://www.edaplayground.com/x/hPZG   -->> 30-07-26 Worked on all th eoperators mainly bit stream operators
