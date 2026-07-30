@@ -26,3 +26,5 @@ https://www.edaplayground.com/x/gKZq  ---> 24-07-2026 Worked on the Compiler dir
 https://www.edaplayground.com/x/pz2r ---> 27-7-26  Worked on the  import and export keyword which is used to call the the tasks and functions in the different modules .Worked on the  different modules  acting as a decoder and Mux  using the compiler directives.
 
 https://www.edaplayground.com/x/Zdru  ---> 28-7-26  Access methods defined in module in class and Assignment Question(+ and *)
+
+https://www.edaplayground.com/x/cMz_   ---> 29-7-26  Worked on the import and exports and implemented them
