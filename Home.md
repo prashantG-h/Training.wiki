@@ -31,6 +31,7 @@ https://www.edaplayground.com/x/cMz_   ---> 29-7-26  Worked on the import and ex
 
 https://www.edaplayground.com/x/hPZG   -->> 30-07-26 Worked on all th eoperators mainly bit stream operators
 
+https://www.edaplayground.com/x/PFRe   -- 03-07-26 Worked on and revised the concepts of the Tagged unions,packed union,unpacked union.
 
 
 
