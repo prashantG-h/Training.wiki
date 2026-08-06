@@ -36,3 +36,5 @@ https://www.edaplayground.com/x/PFRe   -- 03-07-26 Worked on and revised the con
 
 
 https://www.edaplayground.com/x/U6Cx  --. 04-8-2026 worked on the fork-join,any,none 
+
+https://www.edaplayground.com/x/HaHM   ---> 05-08-2026 worked on the static tasks ,static function and function static  and function with delay in fork-join_none
