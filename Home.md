@@ -40,3 +40,5 @@ https://www.edaplayground.com/x/U6Cx  --. 04-8-2026 worked on the fork-join,any,
 https://www.edaplayground.com/x/HaHM   ---> 05-08-2026 worked on the static tasks ,static function and function static  and function with delay in fork-join_none
 
 https://www.edaplayground.com/x/HaHM   --->06-08-2026 Worked on the tasks and functions of all return types,return dynamic,queue array and return class type etc.
+
+https://www.edaplayground.com/x/PZjW  --->18-08-2026 Worked on the constraints of different types.
