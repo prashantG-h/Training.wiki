@@ -43,4 +43,4 @@ https://www.edaplayground.com/x/HaHM   --->06-08-2026 Worked on the tasks and fu
 
 https://www.edaplayground.com/x/PZjW  --->17-08-2026 Worked on the constraints of different types.
 
-https://www.edaplayground.com/x/PZjW  ---> 18-08-2026 Worked on the all types of constraints like conditional,implication constraints,extern,static constarints..
+https://www.edaplayground.com/x/PZjW ---> 18-08-2026 Worked on the all types of constraints like conditional,implication constraints,extern,static constarints..
